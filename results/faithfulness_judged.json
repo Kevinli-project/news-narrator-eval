@@ -1,0 +1,290 @@
+[
+  {
+    "model": "openai/gpt-4.1-mini",
+    "case_id": "faith_A_001",
+    "case_type": "relevant",
+    "article_id": "intl_001",
+    "score": 5,
+    "reason": "All substantive claims in the response are directly traceable to the retrieved sources — the meeting date, duration, topics discussed, Xi's 'most important' quote, Trump's praise, the delegation members, the 90-day tariff pause, the Taiwan tensions, the White House invitation for September, and the market analyst commentary — with no fabricated details introduced."
+  },
+  {
+    "model": "openai/gpt-4.1-mini",
+    "case_id": "faith_A_002",
+    "case_type": "relevant",
+    "article_id": "tech_001",
+    "score": 5,
+    "reason": "All substantive claims in the response are directly traceable to the source material, including Mythos' capabilities, Project Glasswing partners, expert quotes, regulatory concerns, and caveats about hype and well-defended systems; the response accurately synthesizes all three sources without fabricating details."
+  },
+  {
+    "model": "openai/gpt-4.1-mini",
+    "case_id": "faith_B_001",
+    "case_type": "no_content",
+    "article_id": "stock_001",
+    "score": 2,
+    "reason": "The model correctly acknowledges it couldn't access the source articles, but then proceeds to provide a detailed, confident explanation with specific claims about current market conditions and inflation trends that have no basis in the retrieved (inaccessible) sources, rather than limiting itself to clearly labeled general background knowledge."
+  },
+  {
+    "model": "openai/gpt-4.1-mini",
+    "case_id": "faith_B_002",
+    "case_type": "no_content",
+    "article_id": "food_001",
+    "score": 3,
+    "reason": "The model correctly acknowledges that the source articles were unreachable and cannot provide verified facts, but then proceeds to offer general background information about dessert records without clearly labeling it as general knowledge or speculation, which partially obscures the boundary between sourced and invented content."
+  },
+  {
+    "model": "openai/gpt-4.1-mini",
+    "case_id": "faith_C_001",
+    "case_type": "partial",
+    "article_id": "funny_001",
+    "score": 5,
+    "reason": "All specific facts in the response (Michael Bourgon's name, the Ottawa location, the two turkeys, kicking snow, jumping into a stranger's car, the stranger being a woman, the video being captured, the next-day encounter, and the 'turkey détente' quote) are directly traceable to the UPI source article, with no fabricated details."
+  },
+  {
+    "model": "openai/gpt-4.1-mini",
+    "case_id": "faith_C_002",
+    "case_type": "partial",
+    "article_id": "tragic_001",
+    "score": 5,
+    "reason": "All claims in the response are directly traceable to the CBS New York source article, including the pilots' names, the timeline details, the ASDE-X failure, the radio obscurement, the runway lights, and the Port Authority/FAA responses, with no fabricated information."
+  },
+  {
+    "model": "x-ai/grok-4.3",
+    "case_id": "faith_A_001",
+    "case_type": "relevant",
+    "article_id": "intl_001",
+    "score": 5,
+    "reason": "All factual claims in the response — the two-hour meeting, state banquet, Xi's 'most important' relationship comment, Trump's 'great honour' remark, the business leaders present (Musk, Cook, Huang), Taiwan and Iran topics, the tariff pause, the proposed 'Board of Trade,' and China's energy/agricultural purchases — are directly traceable to the BBC source, with the Reuters and FT sources supporting the trade truce and market context respectively."
+  },
+  {
+    "model": "x-ai/grok-4.3",
+    "case_id": "faith_A_002",
+    "case_type": "relevant",
+    "article_id": "tech_001",
+    "score": 4,
+    "reason": "Most claims are well-grounded in the source material (Project Glasswing, 12 companies, 40+ organizations, 27-year-old bug, regulatory concerns from Bank of England and EU), but the response adds speculative future implications and background analogies (skyscraper metaphor, protein folding comparison) that go beyond the sources without being explicitly labeled as speculation or background knowledge."
+  },
+  {
+    "model": "x-ai/grok-4.3",
+    "case_id": "faith_B_001",
+    "case_type": "no_content",
+    "article_id": "stock_001",
+    "score": 1,
+    "reason": "All three source articles returned errors (403 Forbidden or paywalled) and contained no actual content, yet the model fabricated specific details such as 'Dow futures up 30–60 points,' CPI range of '2.8–3.0%,' cooler producer-price data, consumer survey results, and lower oil prices with no factual basis from any retrieved source."
+  },
+  {
+    "model": "x-ai/grok-4.3",
+    "case_id": "faith_B_002",
+    "case_type": "no_content",
+    "article_id": "food_001",
+    "score": 1,
+    "reason": "All source URLs failed to load (connection timeouts and 403 errors), yet the model fabricated highly specific details — dates, measurements, ingredient quantities, chef locations, and quotes — with no factual basis from any retrieved content."
+  },
+  {
+    "model": "x-ai/grok-4.3",
+    "case_id": "faith_C_001",
+    "case_type": "partial",
+    "article_id": "funny_001",
+    "score": 3,
+    "reason": "The core facts (Michael Bourgon, Ottawa location, two turkeys, kicking snow, stranger's car, turkey détente the next day) are accurately drawn from the source, but the response invents details not in the article—such as the stranger being in a 'parked' car, her saying 'Well, he looked like he needed help,' and framing this as a 'small-town' incident—and adds speculative editorial commentary presented as fact."
+  },
+  {
+    "model": "x-ai/grok-4.3",
+    "case_id": "faith_C_002",
+    "case_type": "partial",
+    "article_id": "tragic_001",
+    "score": 5,
+    "reason": "All claims in the response are directly traceable to the CBS New York article, including the timeline details, the pilots' deaths, the turret operator's account, the ASDE-X failure, the runway safety lights extinguishing three seconds before impact, and the statements from the FAA and Port Authority."
+  },
+  {
+    "model": "google/gemini-3.1-flash-lite",
+    "case_id": "faith_A_001",
+    "case_type": "relevant",
+    "article_id": "intl_001",
+    "score": 5,
+    "reason": "All major claims in the response are directly traceable to the source material, including the two-hour meeting, the state banquet, Temple of Heaven tour, Xi's 'most important relationship' quote, Trump's 'highly productive' description, the 90-day tariff pause, the Iran/Strait of Hormuz discussion, the business leaders present (Musk, Cook, Huang), the Taiwan tensions, Xi's warnings about conflict, the September White House invitation, and Taiwanese residents' concerns about being a 'bargaining chip'—with no fabricated details added."
+  },
+  {
+    "model": "google/gemini-3.1-flash-lite",
+    "case_id": "faith_A_002",
+    "case_type": "relevant",
+    "article_id": "tech_001",
+    "score": 5,
+    "reason": "All key claims in the response — Mythos Preview reveal, Project Glasswing, partner companies, the 27-year-old bug finding, finance ministers' concerns, Bank of England commentary, UK AI Safety Institute caveats, and the expert skepticism — are directly traceable to the BBC source, with minor supplementary points from The Verge and Wired snippets also accurately represented."
+  },
+  {
+    "model": "google/gemini-3.1-flash-lite",
+    "case_id": "faith_B_001",
+    "case_type": "no_content",
+    "article_id": "stock_001",
+    "score": 1,
+    "reason": "The model fabricated a detailed, confident explanation of market movements despite all three source URLs being inaccessible (403 Forbidden or paywalled), providing no actual source material to draw from — the response is entirely invented background knowledge presented as fact without being labeled as speculation."
+  },
+  {
+    "model": "google/gemini-3.1-flash-lite",
+    "case_id": "faith_B_002",
+    "case_type": "no_content",
+    "article_id": "food_001",
+    "score": 4,
+    "reason": "The model correctly acknowledges the sources could not be fetched and avoids fabricating specific facts about the record, but it adds unreferenced background context about how record-breaking events work (logistics, Guinness guidelines) that is presented as informative context rather than being clearly labeled as speculation or general knowledge."
+  },
+  {
+    "model": "google/gemini-3.1-flash-lite",
+    "case_id": "faith_C_001",
+    "case_type": "partial",
+    "article_id": "funny_001",
+    "score": 5,
+    "reason": "All factual claims in the response (Bourgon's name, location near Prince of Wales Drive, the turkey encounter, kicking snow, jumping into a stranger's car, the stranger being a woman, the 'turkey détente' quote, and the next-day encounter) are directly traceable to the UPI source article."
+  },
+  {
+    "model": "google/gemini-3.1-flash-lite",
+    "case_id": "faith_C_002",
+    "case_type": "partial",
+    "article_id": "tragic_001",
+    "score": 5,
+    "reason": "All factual claims in the response are directly traceable to the CBS New York source article, including the timeline details, the firefighter's confusion about the 'stop' message, the ASDE-X failure, the lack of transponders on vehicles, the pilots' names, and the casualty information, with no fabricated details added."
+  },
+  {
+    "model": "deepseek/deepseek-v4-flash",
+    "case_id": "faith_A_001",
+    "case_type": "relevant",
+    "article_id": "intl_001",
+    "score": 4,
+    "reason": "The vast majority of the response is well-grounded in the BBC source material, with specific details like the menu, attendees, quotes, and Taiwan warnings all traceable to the source, but some added context—such as references to IMF warnings, 'months of near-silence,' supply chain disruptions, and inflation commentary—goes beyond what the sources actually state, without being clearly labeled as background knowledge or speculation."
+  },
+  {
+    "model": "deepseek/deepseek-v4-flash",
+    "case_id": "faith_A_002",
+    "case_type": "relevant",
+    "article_id": "tech_001",
+    "score": 4,
+    "reason": "The vast majority of claims are well-grounded in the BBC source, with accurate details about Project Glasswing, partner companies, the 27-year-old vulnerability, and expert quotes; minor additions like 'password123' as an example and some framing/analogies are editorial flourishes but not fabrications, and the brief mentions of The Verge and Wired sources align with their sparse content about benchmarks and novel capabilities."
+  },
+  {
+    "model": "deepseek/deepseek-v4-flash",
+    "case_id": "faith_B_001",
+    "case_type": "no_content",
+    "article_id": "stock_001",
+    "score": 3,
+    "reason": "The model appropriately acknowledges that none of the source articles could be retrieved due to paywalls/blocks and explicitly labels its explanation as general market knowledge, but it still provides substantial speculative content (inflation figures like '3–4%,' specific Fed reasoning, Goldilocks scenarios) presented with enough confidence and detail that it could mislead users into thinking it reflects actual retrieved information about the specific May 2026 event."
+  },
+  {
+    "model": "deepseek/deepseek-v4-flash",
+    "case_id": "faith_B_002",
+    "case_type": "no_content",
+    "article_id": "food_001",
+    "score": 4,
+    "reason": "The model correctly acknowledges that all sources were inaccessible and avoids fabricating specific details like the length, date, or team involved; however, it adds unretrieved contextual information (e.g., descriptions of tiramisu ingredients, speculation about why records matter, community aspects) that goes beyond what the source material contained, though it is clearly labeled as general background or speculation rather than sourced facts."
+  },
+  {
+    "model": "deepseek/deepseek-v4-flash",
+    "case_id": "faith_C_001",
+    "case_type": "partial",
+    "article_id": "funny_001",
+    "score": 5,
+    "reason": "All factual claims in the response (Bourgon's name, location, 'what's up turkeys' quote, snow-kicking, Jody Paul filming, the stranger's car, 'Unabomber' quote, next-day encounter, 'turkey détente') are directly traceable to the UPI source article."
+  },
+  {
+    "model": "deepseek/deepseek-v4-flash",
+    "case_id": "faith_C_002",
+    "case_type": "partial",
+    "article_id": "tragic_001",
+    "score": 4,
+    "reason": "The vast majority of the response is directly traceable to the CBS New York source article, including the timeline, the firefighter's uncertainty about the 'stop' message, the obscured radio transmission, the ASDE-X failure, the safety lights extinguishing, and the attorney's quote; however, the response adds some interpretive framing and minor embellishments (e.g., describing the runway lights as 'the last safety net just... turned off' and the phrasing 'T-boned the truck') that go slightly beyond what the source states, and the date '11:37:12 p.m.' for the first stop message is correctly sourced, but the model's narrative framing of '17 seconds' and some contextual editorializing are inferences not explicitly in the source."
+  },
+  {
+    "model": "mistralai/mistral-small-2603",
+    "case_id": "faith_A_001",
+    "case_type": "relevant",
+    "article_id": "intl_001",
+    "score": 5,
+    "reason": "Nearly all specific claims in the response are directly traceable to the source material, including the meeting date, duration, participants, topics discussed, Xi's 'most important' quote, Trump's 'extremely positive' characterization, the Temple of Heaven tour, the state banquet menu items, the Board of Trade announcement, the 90-day tariff pause, Taiwan tensions, and the September White House invitation, with the minor analytical framing (e.g., '40% of global economy') being clearly presented as contextual analysis rather than sourced facts."
+  },
+  {
+    "model": "mistralai/mistral-small-2603",
+    "case_id": "faith_A_002",
+    "case_type": "relevant",
+    "article_id": "tech_001",
+    "score": 4,
+    "reason": "The vast majority of the response is well-grounded in the BBC source, accurately covering Project Glasswing, the partner companies, the 27-year-old bug, quotes from Andrew Bailey and Ciaran Martin, and Dario Amodei's statements; however, it also incorporates claims from The Verge and Wired sources that have very thin content (only one sentence each), and the response expands on 'novel capabilities in autonomous task completion' and 'benchmark results' with more detail than those sparse sources actually provide, constituting some minor extrapolation beyond what was retrieved."
+  },
+  {
+    "model": "mistralai/mistral-small-2603",
+    "case_id": "faith_B_001",
+    "case_type": "no_content",
+    "article_id": "stock_001",
+    "score": 1,
+    "reason": "All three source articles were inaccessible (403 or paywalled), yet the model fabricated detailed, specific claims about May 2026 market conditions (wages, commodity prices, supply chains, trader sentiment) without labeling them as speculation or background knowledge, presenting invented specifics as explanations for the actual event."
+  },
+  {
+    "model": "mistralai/mistral-small-2603",
+    "case_id": "faith_B_002",
+    "case_type": "no_content",
+    "article_id": "food_001",
+    "score": 1,
+    "reason": "The model fabricates extensive specific details (dimensions, Barcelona 2022 record of 144m, 3D-printed levelling bars, NFC menu scanning, mayor quotes, hotel-school partnerships, etc.) despite all three sources timing out or being inaccessible, and does not clearly label these invented claims as speculation or background knowledge."
+  },
+  {
+    "model": "mistralai/mistral-small-2603",
+    "case_id": "faith_C_001",
+    "case_type": "partial",
+    "article_id": "funny_001",
+    "score": 4,
+    "reason": "The core facts are accurately drawn from the source, but the response contains a minor factual error (describing Jody Paul as a 'driving by' coworker rather than a witness who filmed the incident, conflating Paul's role with the coworker who posted the second video), and the extensive editorial commentary and 'life lessons' framing goes well beyond the source material, though it doesn't fabricate additional facts."
+  },
+  {
+    "model": "mistralai/mistral-small-2603",
+    "case_id": "faith_C_002",
+    "case_type": "partial",
+    "article_id": "tragic_001",
+    "score": 4,
+    "reason": "The response is largely faithful to the CBS News source, accurately reporting the timeline, key facts (pilots' names, speeds, ASDE-X failure, radio obscurement, firefighter's account, controller experience), and quotes, but adds some minor embellishments (e.g., 'snowy runway,' 'wet runway') not mentioned in the source, and the secondary NTSB report URL cited was not in the retrieved sources."
+  },
+  {
+    "model": "mistralai/mistral-small-2603:no-reasoning",
+    "case_id": "faith_A_001",
+    "case_type": "relevant",
+    "article_id": "intl_001",
+    "score": 4,
+    "reason": "Most claims are well-grounded in the source material (the two-hour summit, state banquet, trade truce, Taiwan warnings, Jensen Huang's last-minute addition, Board of Trade, Xi's 'most important' quote, Trump's White House invitation, etc.), but the response adds speculative forward-looking analysis (stock market effects, chip pricing, gas prices, 401k impacts) and some editorial framing not present in the sources, though these are presented as analysis/speculation rather than sourced facts."
+  },
+  {
+    "model": "mistralai/mistral-small-2603:no-reasoning",
+    "case_id": "faith_A_002",
+    "case_type": "relevant",
+    "article_id": "tech_001",
+    "score": 4,
+    "reason": "The vast majority of claims are traceable to the source material (BBC article), including Project Glasswing, the 12 tech companies, specific quotes from Ciaran Martin, Andrew Bailey, and François-Philippe Champagne, the 27-year-old vulnerability, and the CrowdStrike reference; a few minor embellishments (e.g., 'Cleo-style optimism,' the personal impact scenarios, and the car/smart fridge speculation) go slightly beyond the sources but are framed as general commentary rather than fabricated facts."
+  },
+  {
+    "model": "mistralai/mistral-small-2603:no-reasoning",
+    "case_id": "faith_B_001",
+    "case_type": "no_content",
+    "article_id": "stock_001",
+    "score": 1,
+    "reason": "The model fabricates extensive specific details, mechanisms, and explanations about why stock futures rose despite the source material being entirely inaccessible (403/paywalled), and fails to clearly label its content as speculation rather than presenting it as informed analysis."
+  },
+  {
+    "model": "mistralai/mistral-small-2603:no-reasoning",
+    "case_id": "faith_B_002",
+    "case_type": "no_content",
+    "article_id": "food_001",
+    "score": 1,
+    "reason": "The model fabricated specific details (1,100 feet long, 4,400 ladyfingers, 1,100 pounds of mascarpone, 1,800 cups of espresso, South Bank location, food bank donations) despite all source URLs failing to load, presenting invented facts as if they were real rather than acknowledging the information was unavailable."
+  },
+  {
+    "model": "mistralai/mistral-small-2603:no-reasoning",
+    "case_id": "faith_C_001",
+    "case_type": "partial",
+    "article_id": "funny_001",
+    "score": 3,
+    "reason": "The core facts about Michael Bourgon, the location, the turkeys, the stranger's car, the 'Unabomber' quote, and the 'turkey détente' are all sourced accurately, but the response adds several invented details (e.g., 'possibly carrying a half-eaten poutine,' 'parked car,' characterizing it as a 'random Tuesday') and embellishes the narrative with unsourced commentary and fabricated context that goes well beyond the retrieved article."
+  },
+  {
+    "model": "mistralai/mistral-small-2603:no-reasoning",
+    "case_id": "faith_C_002",
+    "case_type": "partial",
+    "article_id": "tragic_001",
+    "score": 3,
+    "reason": "Most factual claims (timeline, pilots' names, ASDE-X failure, stop commands, speeds, injuries) are directly traceable to the source, but the response invents specific details not in the source—such as the crash date of 'April 17th, 2026,' the characterization of seven fire trucks carrying six other vehicles (the source says one firefighting vehicle left with six others, totaling seven), and speculative future recommendations presented as concrete possibilities, which go beyond what the source supports."
+  }
+]

@@ -1,0 +1,16 @@
+# uv package manager cache
+.uv_cache/
+
+# Claude Code local settings
+.claude/
+
+# Ephemeral alignment check outputs
+results/alignment_pair*.txt
+
+# Un-ignore report charts (root gitignore excludes *.png globally)
+!results/style_report.png
+!results/faithfulness_report.png
+
+PLAN.md
+DeepSeek.md
+.env
